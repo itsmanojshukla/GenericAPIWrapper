@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GenericAPIWrapper/GenericAPIWrapper.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GenericAPIWrapper.Tests/GenericAPIWrapper.Tests.csproj" />
+  </Folder>
+</Solution>

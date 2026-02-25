@@ -1,0 +1,20 @@
+# .NET build outputs
+bin/
+obj/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+*.nuspec
+
+# User-specific files
+*.user
+*.suo
+.vs/
+
+# Rider / JetBrains
+.idea/
+
+# OS artefacts
+.DS_Store
+Thumbs.db
